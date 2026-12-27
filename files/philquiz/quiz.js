@@ -289,7 +289,7 @@ function renderCompare() {
   for (const qi of Q.map((q, i) => i)) {
     const ua = S.answers[qi], pa = p.ans[qi];
     if (!isReal(ua) || !pa) continue;
-    const ag = agree(qi, ua, pa);
+    const ag = Math.round(agree(qi, ua, pa) * 1e12) / 1e12;
     if (ag == null) continue;
     lines.push({ qi, ua, pa, ag });
   }

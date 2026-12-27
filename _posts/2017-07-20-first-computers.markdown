@@ -47,7 +47,7 @@ wordcount:	1039
 </center>
 
 
-<p>People think they know what they mean when they say "computer" - it's the thing with a screen and a mouse that gives you cat photos. In that narrow sense, the <a href="{{SDS}}">SDS 940</a> (1968) that ran <a href="{{NLS}}">Engelbart's On-Line System</a> was 'the first computer'.</p>
+<p>People think they know what they mean when they say "computer" - it's the thing with a screen and a mouse that gives you cat photos. In that narrow sense, the <a href="{{SDS}}">SDS 940</a> (1968) that ran <a href="{{NLS}}">Engelbart's On-Line System</a> was 'the first computer'. Engelbart's team had already used a mouse and shared display with NLS on a CDC 3100 in 1967.</p>
 
 
 <p>This is obviously no good: it disqualifies a hundred years of earlier digital computers. Luckily, the name's a clue: computers are things that do computations. However, <a href="{{Digit}}">all of reality</a> can be <a href="{{Aaronson}}">usefully considered as computation</a>. So a computer can't be just "a system which transforms physical information", because everything does that. </p>

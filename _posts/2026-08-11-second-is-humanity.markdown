@@ -40,9 +40,9 @@ Model each milestone as a Poisson process with a global annual rate: roughly 132
 
 Per half-second, the marginals look fine for my side: a birth with probability 0.88, first steps 0.86, a first word 0.87. Then it degrades: a first period 0.65, a death 0.62, a wedding 0.55 — falling to 0.21 in the Tuesday-evening trough, when almost nowhere on Earth is marrying.
 
-The conjunction — all six beats in one half-second — comes out around **0.14**, ranging from 0.03 to 0.29 over the week. "With high probability" is false. It's one half-second in seven.
+The conjunction — all six beats in one half-second — comes out around **0.10**, ranging from 0.03 to 0.29 over the week. "With high probability" is false. It's roughly one half-second in ten.
 
-The sentence becomes true if you widen the window: all six beats with p > 0.9 at about 2.5 seconds in a typical hour, or about 7 seconds if you insist it hold at *any* hour of the week. But the half-second wasn't arbitrary — it was chosen to match the [specious present](https://plato.stanford.edu/entries/consciousness-temporal/#SpePre), the width of one subjective *now*. Stretch it to 7 seconds and the rhetorical fusion breaks: nobody experiences 7 seconds as a moment, so it's no longer "humanity's now contains a whole life", just "some interval contains some things".
+Seven seconds gets the weekly average above 90%. To clear 90% in every hour of the week takes about 22.6 seconds. But the half-second wasn't arbitrary — it was chosen to match the [specious present](https://plato.stanford.edu/entries/consciousness-temporal/#SpePre), the width of one subjective *now*. Stretch it to 7 seconds and the rhetorical fusion breaks: nobody experiences 7 seconds as a moment, so it's no longer "humanity's now contains a whole life", just "some interval contains some things".
 
 
 ## Who is confident about what

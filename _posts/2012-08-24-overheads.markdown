@@ -37,8 +37,8 @@ Average time used for basic upkeep of the organism <a href="#fn:2" id="fnref:2">
 <ul>
     <li>7 hours <a href="{{sleep}}">sleep</a>. (29%)</li>
     <li>7 hours <a href="{{work}}">production</a> (29%)</li>
-    <li>1.5 hours <a href="{{comm}}">commute</a> (8%).</li>
-    <li>1.5 hours <a href="{{cook}}">cooking/eating</a>. (8%)</li>
+    <li>1.5 hours <a href="{{comm}}">commute</a> (6%).</li>
+    <li>1.5 hours <a href="{{cook}}">cooking/eating</a>. (6%)</li>
     <li>0.5 hour <a href="{{shower}}">hygiene</a> (2%)</li>
     <li>0.3 hour <a href="{{exercise}}">exercise</a> (1%)</li>
     <li>0.3 hour <a href="{{shop}}">shopping</a> (1%)</li>

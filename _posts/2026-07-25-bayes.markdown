@@ -74,7 +74,7 @@ Assuming that we want a theory of rationality...
 
 * Help us design experiments. Lindley (1956): expected information gain makes it a theory of *inquiry* (which question to ask), not just belief revision.
 
-* Parsimony. Automatic (marginal likelihood: a model that can fit anything assigns little to any particular dataset \- Jefferys & Berger 1992, MacKay) and explicit (complexity-weighted priors; Solomonoff as the limit). No razor axiom (but simplicity enters from our priors, a backdoor).
+* Parsimony. Automatic (marginal likelihood: a model pays an evidence penalty when only a small fraction of its prior mass fits the observed data well) and explicit (complexity-weighted priors; Solomonoff as the limit). No razor axiom (but simplicity enters from our priors, a backdoor).
 
 <br>
 

@@ -81,7 +81,7 @@
 			1951: <i>Group theory</i>:<br> Another big result in the word problem for groups. (unpublished)
 		</li><br>
 		<li>
-			1951: <i>Chess engine</i>:<br> <a href="http://www.turingarchive.org/browse.php/B/7">Published the first algorithm</a> to play a full game of chess automatically.
+			1951: <i>Chess engine</i>:<br> <a href="http://www.turingarchive.org/browse.php/B/7">Completed the chess typescript later published in <i>Faster than Thought</i> (1953)</a>.
 		</li><br>
 		<li>
 			1952: <i>Mathematical biology</i>:<br> <a href="https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis">a profound chemical theory</a> of how life grows, now a textbook model of morphogenesis.

@@ -148,7 +148,7 @@ You don't hear so much about these "emergent capabilities" <a href="#fn:1" id="f
 
 ## 2023
 
-* <a id="tool-use"></a>**Tool use.** "Toolformer" taught itself when to call a calculator, search engine, translator, calendar. It only got any good at sequencing these things around 800M parameters. The ReAct harness (2022) had already interleaved reasoning with actions. Tools are another instance of directed research - but really not that directed. ([Schick et al. (2023)](https://arxiv.org/abs/2302.04761); [Yao et al. (2022)](https://arxiv.org/abs/2210.03629)).
+* <a id="tool-use"></a>**Tool use.** "Toolformer" taught itself when to call a calculator, search engine, translator, calendar. Models generally began to benefit from individual tool calls around 775M parameters, with Wikipedia search an exception. The ReAct harness (2022) had already interleaved reasoning with actions. Tools are another instance of directed research - but really not that directed. ([Schick et al. (2023)](https://arxiv.org/abs/2302.04761); [Yao et al. (2022)](https://arxiv.org/abs/2210.03629)).
 
 * <a id="world-models"></a>**Basic world models.** A GPT trained only on lists of Othello moves built an internal representation of the board. Llama-2 has linear representations of places' latitude and longitude and of events' dates. These get more accurate with scale. ([Li et al. (2022)](https://arxiv.org/abs/2210.13382); [Nanda, Lee & Wattenberg (2023)](https://arxiv.org/abs/2309.00941); [Gurnee & Tegmark (2023)](https://arxiv.org/abs/2310.02207)).
 

@@ -60,8 +60,10 @@ Three possible reactions to the realisation that 75% of your time is not wholly 
 <br>
 
 <hr />
-
-<br>
+(8%).
+(6%).
+<br>(8%).
+(6%).
 
 # Against the dying of the day
 
